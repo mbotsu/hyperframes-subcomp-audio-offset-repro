@@ -1,0 +1,30 @@
+<template id="slide-1-template">
+  <div data-composition-id="slide-1" data-width="1920" data-height="1080">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <div
+      id="slide-1-inner"
+      class="clip slide slide-1"
+      data-start="0"
+      data-duration="10"
+      data-track-index="1"
+      style="width:1920px;height:1080px;background:#1e6fff;color:#fff;display:flex;align-items:center;justify-content:center;font:700 120px sans-serif;"
+    >
+      Slide 1 (440Hz)
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(".slide-1", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0);
+      window.__timelines["slide-1"] = tl;
+    </script>
+    <!-- Audio inside the sub-composition. data-start="0" = start of THIS sub-composition. -->
+    <audio
+      id="s1-audio"
+      class="clip"
+      data-start="0"
+      data-duration="10"
+      data-track-index="2"
+      src="assets/audio/slide-1.wav"
+    ></audio>
+  </div>
+</template>

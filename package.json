@@ -1,0 +1,11 @@
+{
+  "name": "hyperframes-subcomp-audio-offset-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes preview",
+    "dev:bad": "npx --yes hyperframes@0.5.4 preview",
+    "dev:good": "npx --yes hyperframes@0.5.3 preview",
+    "render": "npx --yes hyperframes render"
+  }
+}
